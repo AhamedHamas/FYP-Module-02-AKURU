@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "bilstm/bilstm_grapheme_best.pt",
+      "size_bytes": 2434015,
+      "sha256": "35433fc65a1e60311da15d18256eb2a13a3adf666960df76246780be116a0655",
+      "purpose": "Trained BiLSTM grapheme segmentation checkpoint"
+    },
+    {
+      "path": "bilstm/grapheme_to_idx.json",
+      "size_bytes": 3138,
+      "sha256": "76fc8f31429cc8ab2744df48e7267e990331c8016f85fb4bef57685907b7f8a9",
+      "purpose": "Grapheme vocabulary used by the checkpoint"
+    },
+    {
+      "path": "bilstm/tag_to_idx.json",
+      "size_bytes": 42,
+      "sha256": "de40d6d4d544a0f1a6921297d7ea33dd3ee678385d889ff4c7b1f64a9f83683a",
+      "purpose": "BIES tag vocabulary used by the checkpoint"
+    },
+    {
+      "path": "bilstm/model_config_grapheme.json",
+      "size_bytes": 483,
+      "sha256": "cab5c43dbb859c7373e267ea051be87cd1363fc6df70dea0079f44ed4e4e4f1e",
+      "purpose": "BiLSTM architecture configuration"
+    },
+    {
+      "path": "dictionary/dictionary_set.json",
+      "size_bytes": 8294,
+      "sha256": "b0d8eabf2ba515db9364dbb7ddd12bdf08561e9fa465c66485de338e10fa6d77",
+      "purpose": "Validated Sinhala dictionary words"
+    },
+    {
+      "path": "dictionary/word_frequency.json",
+      "size_bytes": 10116,
+      "sha256": "66e3667d2383d548177575792738fd0808238c1a52a44d6e9c2dd272ab61e13b",
+      "purpose": "Dictionary word frequency scores"
+    },
+    {
+      "path": "context/unigram_frequency.json",
+      "size_bytes": 10116,
+      "sha256": "86a28893409a4a1f75014b82ff3c60e9956e948c0b1afe091db01f78ba649c6f",
+      "purpose": "Context unigram frequency scores"
+    },
+    {
+      "path": "context/bigram_frequency.json",
+      "size_bytes": 202182,
+      "sha256": "bc84c4a52d5cf589fbdeab6e4c05c4dcadc2ef5e6dcd84979ebe353d8eafea03",
+      "purpose": "Context bigram frequency scores"
+    },
+    {
+      "path": "error_correction/confusion_matrix.json",
+      "size_bytes": 16389,
+      "sha256": "b62f33b8b70c9c43c5e5f361351b7181aca1ee221d86e64dd3c44d1d7fd87ee9",
+      "purpose": "Sinhala visual and modifier confusion costs"
+    }
+  ]
+}

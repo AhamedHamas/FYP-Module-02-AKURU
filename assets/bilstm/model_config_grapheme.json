@@ -1,0 +1,25 @@
+{
+  "vocab_size": 196,
+  "embedding_dim": 64,
+  "hidden_dim": 128,
+  "num_tags": 4,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "pad_idx": 0,
+  "tag_to_idx": {
+    "B": 0,
+    "I": 1,
+    "E": 2,
+    "S": 3
+  },
+  "best_epoch": 14,
+  "best_val_loss": 1.7309782672674366e-08,
+  "external_test_results": {
+    "bies_tag_accuracy": 1.0,
+    "boundary_precision": 1.0,
+    "boundary_recall": 1.0,
+    "boundary_f1": 1.0,
+    "exact_match_accuracy": 1.0,
+    "unknown_grapheme_rate": 0.0
+  }
+}

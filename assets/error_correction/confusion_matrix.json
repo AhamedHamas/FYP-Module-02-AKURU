@@ -1,0 +1,680 @@
+{
+  "version": 1,
+  "generated_on": "2026-07-29",
+  "description": "Sinhala grapheme substitution costs for Module 02. Lower cost means a more plausible visual/orthographic confusion.",
+  "default_substitution_cost": 1.0,
+  "methodology": {
+    "synthetic_counts_note": "Counts measure how often seeded pairs were exercised in the existing synthetic evaluation; they are not independent estimates of real OCR prevalence.",
+    "literature_pairs_note": "Published OCR pairs use conservative costs unless also supported by project results.",
+    "modifier_rule_note": "Modifier pairs apply only when the base portion of two graphemes is identical."
+  },
+  "sources": [
+    {
+      "id": "module02_synthetic",
+      "path": "Module02_Synthetic_Evaluation_Outputs/synthetic_pairs.csv",
+      "substitution_events": 719
+    },
+    {
+      "id": "ucsc_ocr_appendix_b",
+      "title": "Improving and Measuring OCR Accuracy for Sinhala with Tesseract",
+      "url": "https://dl.ucsc.cmb.ac.lk/jspui/handle/123456789/4455"
+    },
+    {
+      "id": "sinspell_error_class",
+      "title": "SinSpell: A Comprehensive Spelling Checker for Sinhala",
+      "url": "https://arxiv.org/abs/2107.02983"
+    }
+  ],
+  "pairs": [
+    {
+      "left": "ක",
+      "right": "ග",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 101,
+      "symmetric": true
+    },
+    {
+      "left": "ප",
+      "right": "ය",
+      "cost": 0.6,
+      "similarity": 0.4,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 98,
+      "symmetric": true
+    },
+    {
+      "left": "ම",
+      "right": "ල",
+      "cost": 0.6,
+      "similarity": 0.4,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 94,
+      "symmetric": true
+    },
+    {
+      "left": "ස",
+      "right": "ශ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "sibilant",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 86,
+      "symmetric": true
+    },
+    {
+      "left": "ග",
+      "right": "ඟ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "marked_variant",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 60,
+      "symmetric": true
+    },
+    {
+      "left": "න",
+      "right": "ණ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "marked_variant",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 30,
+      "symmetric": true
+    },
+    {
+      "left": "ත",
+      "right": "න",
+      "cost": 0.5,
+      "similarity": 0.5,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 30,
+      "symmetric": true
+    },
+    {
+      "left": "ද",
+      "right": "ව",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 30,
+      "symmetric": true
+    },
+    {
+      "left": "බ",
+      "right": "ව",
+      "cost": 0.5,
+      "similarity": 0.5,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 27,
+      "symmetric": true
+    },
+    {
+      "left": "ල",
+      "right": "ළ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "marked_variant",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 26,
+      "symmetric": true
+    },
+    {
+      "left": "ට",
+      "right": "ඩ",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 25,
+      "symmetric": true
+    },
+    {
+      "left": "ප",
+      "right": "බ",
+      "cost": 0.5,
+      "similarity": 0.5,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 21,
+      "symmetric": true
+    },
+    {
+      "left": "දෙ",
+      "right": "දේ",
+      "cost": 0.4,
+      "similarity": 0.6,
+      "category": "vowel_length",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 20,
+      "symmetric": true
+    },
+    {
+      "left": "ශ",
+      "right": "ෂ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "sibilant",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 19,
+      "symmetric": true
+    },
+    {
+      "left": "කො",
+      "right": "කෝ",
+      "cost": 0.4,
+      "similarity": 0.6,
+      "category": "vowel_length",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 17,
+      "symmetric": true
+    },
+    {
+      "left": "ත",
+      "right": "ද",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 15,
+      "symmetric": true
+    },
+    {
+      "left": "ච",
+      "right": "ජ",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "project_observed",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 11,
+      "symmetric": true
+    },
+    {
+      "left": "පො",
+      "right": "පෝ",
+      "cost": 0.4,
+      "similarity": 0.6,
+      "category": "vowel_length",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 6,
+      "symmetric": true
+    },
+    {
+      "left": "ගො",
+      "right": "ගෝ",
+      "cost": 0.4,
+      "similarity": 0.6,
+      "category": "vowel_length",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 3,
+      "symmetric": true
+    },
+    {
+      "left": "තෙ",
+      "right": "තේ",
+      "cost": 0.4,
+      "similarity": 0.6,
+      "category": "vowel_length",
+      "evidence": "module02_seed",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "රූ",
+      "right": "රෑ",
+      "cost": 0.4,
+      "similarity": 0.6,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ඇ",
+      "right": "ඈ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "independent_vowel_length",
+      "evidence": "sinspell_error_class",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ඉ",
+      "right": "ඊ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "independent_vowel_length",
+      "evidence": "sinspell_error_class",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "උ",
+      "right": "ඌ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "independent_vowel_length",
+      "evidence": "sinspell_error_class",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "එ",
+      "right": "ඒ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "independent_vowel_length",
+      "evidence": "sinspell_error_class",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ඔ",
+      "right": "ඕ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "රු",
+      "right": "රැ",
+      "cost": 0.45,
+      "similarity": 0.55,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "බ",
+      "right": "ඹ",
+      "cost": 0.5,
+      "similarity": 0.5,
+      "category": "marked_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ම",
+      "right": "ඹ",
+      "cost": 0.5,
+      "similarity": 0.5,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "අ",
+      "right": "ආ",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "independent_vowel_length",
+      "evidence": "sinspell_error_class",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ජ",
+      "right": "ඦ",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "marked_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ඩ",
+      "right": "ඬ",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "marked_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ද",
+      "right": "ඳ",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "marked_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ව",
+      "right": "ච",
+      "cost": 0.55,
+      "similarity": 0.45,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ජ",
+      "right": "ඡ",
+      "cost": 0.6,
+      "similarity": 0.4,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ම",
+      "right": "ඔ",
+      "cost": 0.6,
+      "similarity": 0.4,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ය",
+      "right": "ස",
+      "cost": 0.6,
+      "similarity": 0.4,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "හ",
+      "right": "ග",
+      "cost": 0.6,
+      "similarity": 0.4,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "හ",
+      "right": "භ",
+      "cost": 0.6,
+      "similarity": 0.4,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "එ",
+      "right": "ළු",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ක",
+      "right": "ඛ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ක",
+      "right": "ත",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ක",
+      "right": "න",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ග",
+      "right": "ඝ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ග",
+      "right": "ශ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ච",
+      "right": "ඡ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ජ",
+      "right": "ඣ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ට",
+      "right": "ඨ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ට",
+      "right": "ම",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ඩ",
+      "right": "ඪ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ඩ",
+      "right": "ධ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ත",
+      "right": "ථ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ද",
+      "right": "ධ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ප",
+      "right": "ඵ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ප",
+      "right": "ෂ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ඵ",
+      "right": "එ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ඵ",
+      "right": "ළු",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "බ",
+      "right": "ඛ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "බ",
+      "right": "භ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "aspirated_variant",
+      "evidence": "orthographic_family",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    },
+    {
+      "left": "ස",
+      "right": "ඝ",
+      "cost": 0.65,
+      "similarity": 0.35,
+      "category": "published_ocr",
+      "evidence": "ucsc_ocr_appendix_b",
+      "synthetic_event_count": 0,
+      "symmetric": true
+    }
+  ],
+  "modifier_pairs": [
+    {
+      "left": "ැ",
+      "right": "ෑ",
+      "cost": 0.35,
+      "similarity": 0.65,
+      "category": "vowel_length",
+      "symmetric": true
+    },
+    {
+      "left": "ි",
+      "right": "ී",
+      "cost": 0.35,
+      "similarity": 0.65,
+      "category": "vowel_length",
+      "symmetric": true
+    },
+    {
+      "left": "ු",
+      "right": "ූ",
+      "cost": 0.35,
+      "similarity": 0.65,
+      "category": "vowel_length",
+      "symmetric": true
+    },
+    {
+      "left": "ෘ",
+      "right": "ෲ",
+      "cost": 0.4,
+      "similarity": 0.6,
+      "category": "vowel_length",
+      "symmetric": true
+    },
+    {
+      "left": "ෙ",
+      "right": "ේ",
+      "cost": 0.35,
+      "similarity": 0.65,
+      "category": "vowel_length",
+      "symmetric": true
+    },
+    {
+      "left": "ො",
+      "right": "ෝ",
+      "cost": 0.35,
+      "similarity": 0.65,
+      "category": "vowel_length",
+      "symmetric": true
+    }
+  ]
+}
