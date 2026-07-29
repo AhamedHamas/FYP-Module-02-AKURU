@@ -1,0 +1,52 @@
+{
+  "batch_id": "batch-001",
+  "document_id": "document-001",
+  "module": "module02",
+  "filename": "leaf.png",
+  "ocr_checkpoint": "best_real.pt",
+  "image_size": {
+    "width": 876,
+    "height": 167
+  },
+  "results": [
+    {
+      "line_id": "document-001:1",
+      "source_line_number": 1,
+      "input": "අරලුවතුරබොන්න",
+      "ocr": {
+        "confidence": 0.8793,
+        "y0": 0,
+        "y1": 56
+      },
+      "status": "success",
+      "candidates": [
+        {
+          "rank": 1,
+          "sentence": "අරළු වතුර බොන්න",
+          "score": 0.295918,
+          "segmentation": 0.9999,
+          "dictionary": 0.666667,
+          "frequency": 0.2,
+          "context": 0.1,
+          "correction": 0.8,
+          "corrections": []
+        }
+      ]
+    },
+    {
+      "line_id": "document-001:2",
+      "source_line_number": 2,
+      "input": "යටිකංඉදිමීඋගුරරෙදෙනෙන්",
+      "ocr": {
+        "confidence": 0.8993,
+        "y0": 35,
+        "y1": 79
+      },
+      "status": "error",
+      "error": {
+        "code": "module02_inference_failed",
+        "message": "Example inference failure."
+      }
+    }
+  ]
+}

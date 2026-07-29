@@ -1,0 +1,29 @@
+{
+  "filename": "leaf.png",
+  "size": {
+    "width": 876,
+    "height": 167
+  },
+  "elapsed_ms": 2426.9,
+  "holes_removed": 3,
+  "interline_gap_px": 30,
+  "line_count": 2,
+  "text": "අරලුවතුරබොන්න\nයටිකංඉදිමීඋගුරරෙදෙනෙන්",
+  "lines": [
+    {
+      "id": 1,
+      "y0": 0,
+      "y1": 56,
+      "text": "අරලුවතුරබොන්න",
+      "confidence": 0.8793
+    },
+    {
+      "id": 2,
+      "y0": 35,
+      "y1": 79,
+      "text": "යටිකංඉදිමීඋගුරරෙදෙනෙන්",
+      "confidence": 0.8993
+    }
+  ],
+  "checkpoint": "best_real.pt"
+}
