@@ -1,0 +1,12 @@
+.git
+.github
+tests
+examples
+docs
+*.md
+.DS_Store
+__pycache__
+*.py[cod]
+.venv
+venv
+unknown_word_log.csv

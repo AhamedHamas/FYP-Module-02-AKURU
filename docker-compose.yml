@@ -1,0 +1,10 @@
+services:
+  module02:
+    build: .
+    ports:
+      - "8005:8000"
+    environment:
+      AKURU_HOST: "0.0.0.0"
+      AKURU_PORT: "8000"
+      AKURU_ASSET_ROOT: "/app/assets"
+    restart: unless-stopped
